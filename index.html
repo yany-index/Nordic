@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nordic Studio Technology</title>
+  <!-- Fuente elegante -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* ======= RESET ======= */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Playfair Display', serif;
+      background-color: #0a0a0a;
+      color: #eaeaea;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    a {
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    /* ======= NAVBAR ======= */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    nav img {
+      height: 55px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+    }
+
+    nav ul li a {
+      color: #eaeaea;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+
+    nav ul li a:hover {
+      color: #00aaff;
+    }
+
+    /* ======= HERO ======= */
+    header {
+      height: 100vh;
+      background: linear-gradient(135deg, #000000 20%, #001f3f 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 120px 20px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      color: #fff;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+      color: #bbb;
+    }
+
+    header .btn {
+      margin-top: 30px;
+      padding: 12px 30px;
+      background-color: #00aaff;
+      color: #fff;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header .btn:hover {
+      background-color: #0077cc;
+    }
+
+    /* ======= SECCIONES ======= */
+    section {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about {
+      text-align: center;
+    }
+
+    .about h2 {
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1.15rem;
+      color: #ffffff;
+      line-height: 1.8;
+    }
+
+    /* ======= SERVICIOS ======= */
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .card {
+      background: #111;
+      padding: 40px 25px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0px 6px 20px rgba(0,0,0,0.5);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    .card h3 {
+      color: #00aaff;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      color: #aaa;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      background: #1a1a1a;
+    }
+
+    /* ======= CONTACTO ======= */
+    .contacto {
+      text-align: center;
+    }
+
+    .contacto h2 {
+      color: #fff;
+    }
+
+    .contacto p {
+      color: #ccc;
+      margin: 8px 0;
+    }
+
+    /* ======= FOOTER ======= */
+    footer {
+      background-color: #000;
+      color: #777;
+      text-align: center;
+      padding: 25px;
+      font-size: 0.9rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    footer a {
+      color: #00aaff;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <img src="Imagenes/LOGO.png" alt="Nordic Studio Technology Logo">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#about">Nosotros</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header id="inicio">
+    <h1>Nordic Studio Technology</h1>
+    <p>Integración de contenidos digitales con un enfoque en diseño web elegante, sofisticado y de alto impacto.</p>
+    <a href="#servicios" class="btn">Descubrir más</a>
+  </header>
+
+  <!-- SOBRE NOSOTROS -->
+  <section id="about" class="about">
+    <h2>Sobre Nosotros</h2>
+    <p>En <strong>Nordic Studio Technology</strong> creemos en la innovación digital.  
+       Ayudamos a empresas y emprendedores a construir su presencia online con páginas web modernas, funcionales y visualmente poderosas.  
+       Nuestro compromiso es convertir ideas en experiencias digitales únicas.</p>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <h2 style="text-align:center; color:#fff;">Nuestros Servicios</h2>
+    <div class="servicios">
+      <div class="card">
+        <h3>Diseño Web Premium</h3>
+        <p>Sitios modernos, sofisticados y totalmente adaptables.</p>
+      </div>
+      <div class="card">
+        <h3>Integración Digital</h3>
+        <p>Conectamos herramientas digitales para mayor eficiencia.</p>
+      </div>
+      <div class="card">
+        <h3>Branding Corporativo</h3>
+        <p>Construimos una identidad visual única para tu negocio.</p>
+      </div>
+      <div class="card">
+        <h3>Soporte Continuo</h3>
+        <p>Mantenimiento y actualizaciones constantes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contáctanos</h2>
+    <p>📧 Email: contacto@nordicstudio.com</p>
+    <p>📞 Teléfono: +57 300 123 4567</p>
+    <p>🌍 Bogotá, Colombia</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Nordic Studio Technology | Todos los derechos reservados | <a href="#inicio">Volver arriba</a></p>
+  </footer>
+</body>
+</html>
